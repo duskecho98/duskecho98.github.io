@@ -1,0 +1,1028 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>北向影视_北向影视品牌官网_影视制作与短剧发行_影视拍摄团队</title>
+<meta name="description" content="北向影视是专注品牌短片、企业宣传片与网络短剧的影视制作公司，提供从策划脚本到拍摄剪辑发行的一站式影像服务。">
+<meta name="keywords" content="北向影视,影视制作,宣传片拍摄,短剧发行,视频剪辑">
+<meta name="theme-color" content="#12385f">
+<link rel="canonical" href="https://www.beixiangyingshi.example/">
+<meta property="og:title" content="北向影视_北向影视品牌官网_影视制作与短剧发行">
+<meta property="og:description" content="北向影视提供品牌短片、企业宣传片、网络短剧的全流程制作与发行服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#12385f;
+  --brand-2:#1c5c8c;
+  --accent:#e8a33d;
+  --accent-2:#f6c86a;
+  --ink:#16222e;
+  --ink-soft:#41556a;
+  --line:#d8e1ea;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --ok:#2e8b6f;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,56,95,.10);
+  --shadow-lg:0 14px 40px rgba(18,56,95,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  font-size:clamp(.94rem,.9rem + .25vw,1.02rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(1rem,3vw,2rem)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-size:1.22rem;font-weight:800;letter-spacing:.04em;color:var(--brand);
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;letter-spacing:0;
+  box-shadow:0 4px 12px rgba(18,56,95,.28);
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-soft);letter-spacing:.14em;line-height:1}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand);
+  border-radius:10px;padding:.42rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:focus-visible,.btn:focus-visible,.chip:focus-visible,.icon-btn:focus-visible{
+  outline:3px solid var(--accent-2);outline-offset:2px;
+}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;align-items:center}
+.nav a{
+  color:var(--ink-soft);font-weight:600;font-size:.93rem;
+  padding:.5rem .72rem;border-radius:8px;display:block;
+  transition:background .18s,color .18s;
+}
+.nav a:hover,.nav a:focus-visible{background:#eaf1f8;color:var(--brand);text-decoration:none}
+.nav a.active{color:var(--brand);background:#e7eef6}
+
+/* Hero */
+.hero{
+  position:relative;color:#eaf2fa;overflow:hidden;
+  background:
+    linear-gradient(180deg,rgba(11,33,54,.90),rgba(11,33,54,.78) 45%,rgba(11,33,54,.92)),
+    url("https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  background-color:#0d2540;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:90px;
+  background:linear-gradient(180deg,rgba(13,37,64,0),rgba(244,247,250,.95));
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);
+  align-items:center;padding:clamp(3rem,7vw,5.4rem) 0 clamp(3.4rem,7vw,5rem);
+}
+.kicker{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(232,163,61,.16);border:1px solid rgba(232,163,61,.45);
+  color:var(--accent-2);font-size:.8rem;font-weight:700;letter-spacing:.1em;
+  padding:.32rem .8rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.4vw,3rem);line-height:1.24;margin:0 0 1rem;
+  font-weight:800;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p{color:#c6d8ea;margin:0 0 1.6rem;max-width:46ch;font-size:clamp(.95rem,.9rem+.3vw,1.06rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .16s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#25180a;box-shadow:0 8px 22px rgba(232,163,61,.34)}
+.btn-primary:hover{background:var(--accent-2)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eaf2fa;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.18)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-stats div{text-align:center}
+.hero-stats b{display:block;font-size:clamp(1.2rem,2.6vw,1.7rem);color:#fff;line-height:1.2}
+.hero-stats span{font-size:.78rem;color:#b9cde0;letter-spacing:.04em}
+
+/* Sections */
+section{padding:clamp(2.6rem,5.5vw,4.4rem) 0}
+.section-head{max-width:66ch;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.section-head .eyebrow{
+  color:var(--brand-2);font-weight:800;font-size:.78rem;letter-spacing:.18em;
+  text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.4rem,2.8vw,2rem);line-height:1.3;margin:0 0 .7rem;font-weight:800;color:var(--brand)}
+h3{font-size:clamp(1.05rem,1.6vw,1.18rem);margin:0 0 .5rem;font-weight:750;color:var(--ink)}
+.section-head p{color:var(--ink-soft);margin:0}
+.bg-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Card grid */
+.grid{display:grid;gap:clamp(1rem,2vw,1.5rem)}
+.g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .22s ease,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#bfd2e4}
+.card-media{position:relative;aspect-ratio:16/10;background:#e6eef5;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.tag-pill{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(18,56,95,.86);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;letter-spacing:.05em;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.92rem}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.4rem;font-size:.82rem;color:#6c8199}
+
+/* Chips / filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.45rem 1rem;font-size:.88rem;font-weight:650;
+  cursor:pointer;font-family:inherit;transition:all .16s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-row input{
+  flex:1 1 240px;min-width:0;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-family:inherit;font-size:.93rem;color:var(--ink);background:#fff;
+}
+.search-row input:focus{outline:3px solid #cfe0ef;border-color:var(--brand-2)}
+.empty-note{color:var(--ink-soft);font-size:.92rem;padding:.8rem 0}
+
+/* Icon action buttons */
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);border-radius:999px;padding:.34rem .8rem;
+  font-size:.82rem;font-weight:650;cursor:pointer;font-family:inherit;transition:all .16s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.on{background:#fdf1dc;border-color:var(--accent);color:#8a5c12}
+.icon-btn.on-like{background:#e9f5f0;border-color:#9ed0be;color:#1e6c55}
+
+/* Feature list */
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.3rem;display:flex;gap:1rem;align-items:flex-start;
+  transition:box-shadow .2s,transform .2s,border-color .2s;
+}
+.feature:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#bfd2e4}
+.feature-num{
+  flex:0 0 auto;width:42px;height:42px;border-radius:11px;
+  background:linear-gradient(135deg,#e9f1f9,#d5e4f2);color:var(--brand);
+  display:grid;place-items:center;font-weight:800;font-size:.95rem;
+}
+.feature p{margin:.35rem 0 0;color:var(--ink-soft);font-size:.92rem}
+
+/* Split media */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+.split-media img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%}
+.checklist{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.6rem}
+.checklist li{position:relative;padding-left:1.7rem;color:var(--ink-soft);font-size:.93rem}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.05rem;width:1.15rem;height:1.15rem;
+  display:grid;place-items:center;border-radius:50%;background:#e7f2ed;color:var(--ok);
+  font-size:.72rem;font-weight:800;
+}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem;position:relative}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:10px;padding:.95rem 1.1rem;
+}
+.timeline b{color:var(--brand);display:block;font-size:.94rem;margin-bottom:.15rem}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.9rem}
+
+/* Accordion */
+.acc{display:grid;gap:.7rem}
+.acc-item{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.acc-btn{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;font-family:inherit;
+  padding:.95rem 1.1rem;font-size:.96rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.acc-btn:hover{background:#f6f9fc}
+.acc-btn .caret{color:var(--brand-2);transition:transform .22s;flex:0 0 auto}
+.acc-btn[aria-expanded="true"] .caret{transform:rotate(180deg)}
+.acc-panel{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .28s ease,padding .28s ease}
+.acc-panel.open{padding-bottom:1rem;max-height:420px}
+.acc-panel p{margin:0;color:var(--ink-soft);font-size:.92rem}
+
+/* Newsletter / CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand),#1d4f7d 55%,#2b6a9c);
+  color:#eaf2fa;border-radius:18px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(1.2rem,3vw,2rem);align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem}
+.cta-band p{color:#c6d8ea;margin:0 0 1.2rem}
+.cta-form{display:flex;flex-direction:column;gap:.7rem}
+.cta-form input{
+  padding:.75rem 1rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.1);color:#fff;font-family:inherit;font-size:.93rem;
+}
+.cta-form input::placeholder{color:#b6c9dc}
+.cta-form input:focus{outline:3px solid rgba(246,200,106,.6);border-color:var(--accent-2)}
+.cta-form .btn-primary{justify-content:center}
+.form-msg{font-size:.85rem;color:var(--accent-2);min-height:1.2em}
+
+/* Footer */
+.site-footer{background:#0f2338;color:#a9bccf;padding:clamp(2.2rem,4vw,3rem) 0 1.4rem;margin-top:clamp(2rem,5vw,4rem)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(1.2rem,3vw,2.2rem)}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p{font-size:.89rem;margin:0 0 .7rem;line-height:1.8}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.site-footer a{color:#a9bccf;font-size:.89rem}
+.site-footer a:hover{color:var(--accent-2)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:space-between;font-size:.82rem;
+}
+
+/* Toast & Back to top */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#16222e;color:#fff;padding:.72rem 1.15rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:0 12px 32px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+  max-width:calc(100% - 2rem);text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:16px;bottom:20px;z-index:150;width:46px;height:46px;
+  border-radius:50%;border:1px solid #c9d8e6;background:#fff;color:var(--brand);
+  font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s;
+  display:grid;place-items:center;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* Modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(9,23,38,.62);z-index:210;
+  display:grid;place-items:center;padding:1.2rem;opacity:0;visibility:hidden;transition:opacity .22s;
+}
+.modal-backdrop.show{opacity:1;visibility:visible}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:var(--shadow-lg);position:relative;transform:translateY(12px);transition:transform .24s;
+  max-height:88vh;overflow:auto;
+}
+.modal-backdrop.show .modal{transform:translateY(0)}
+.modal h3{margin-top:0;padding-right:2rem}
+.modal p{color:var(--ink-soft);font-size:.92rem}
+.modal-close{
+  position:absolute;right:.9rem;top:.8rem;border:0;background:#f1f5f9;color:var(--ink-soft);
+  width:34px;height:34px;border-radius:50%;font-size:1.05rem;cursor:pointer;line-height:1;
+}
+.modal-close:hover{background:#e2e8f0;color:var(--brand)}
+.field{margin-bottom:.9rem}
+.field label{display:block;font-size:.86rem;font-weight:700;margin-bottom:.32rem}
+.field input,.field textarea{
+  width:100%;padding:.65rem .85rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.92rem;
+}
+.field input:focus,.field textarea:focus{outline:3px solid #cfe0ef;border-color:var(--brand-2)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding-bottom:3.4rem}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.5rem clamp(1rem,3vw,2rem) .9rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;align-items:stretch;gap:.15rem}
+  .nav a{padding:.65rem .7rem}
+  .split{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem;padding:.9rem}
+  .footer-grid{grid-template-columns:1fr}
+  .to-top{right:12px;bottom:14px}
+  section{padding:2.2rem 0}
+}
+@media (max-width:480px){
+  .hero h1{font-size:1.62rem}
+  .hero-stats{grid-template-columns:1fr;text-align:left}
+  .hero-stats div{display:flex;align-items:baseline;gap:.6rem;justify-content:flex-start}
+  .hero-stats b{font-size:1.25rem}
+  .btn{width:100%;justify-content:center}
+  .hero-actions{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳过导航，直达正文</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="北向影视 首页">
+      <span class="logo-mark" aria-hidden="true">北向</span>
+      <span>北向影视<small>BEIXIANG FILM</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works">作品精选</a></li>
+        <li><a href="#services">制作服务</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#about">关于团队</a></li>
+        <li><a href="#voices">影像观点</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker">品牌影像 MADE BY 北向</span>
+        <h1>北向影视 · 让每一个<em>品牌故事</em>被看见</h1>
+        <p>北向影视是一家专注品牌短片、企业宣传片与网络短剧的影像制作公司。从策划、脚本、勘景到拍摄、剪辑、调色与多渠道发行，我们用一条完整的创作链路，把抽象的定位变成可以被记住的画面。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看作品精选 →</a>
+          <a class="btn btn-ghost" href="#contact">预约项目沟通</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="北向影视关键数据">
+        <div><b>320+</b><span>交付影像项目</span></div>
+        <div><b>9年</b><span>持续创作经验</span></div>
+        <div><b>4.9分</b><span>客户复购评价</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="reveal">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Selected Works</span>
+        <h2>作品精选：北向影视的代表性影像案例</h2>
+        <p>下面按项目类型筛选北向影视近期的代表性作品。每个案例都包含创作背景、拍摄方案与成片亮点，方便你判断是否符合自己的项目气质。</p>
+      </div>
+      <div class="search-row">
+        <label for="workSearch" class="sr-only" style="position:absolute;left:-9999px">搜索作品</label>
+        <input id="workSearch" type="search" placeholder="搜索作品名称或行业，例如：汽车、短剧、非遗" autocomplete="off">
+      </div>
+      <div class="filters" id="workFilters" role="group" aria-label="作品分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="brand" aria-pressed="false">品牌短片</button>
+        <button class="chip" data-filter="corp" aria-pressed="false">企业宣传片</button>
+        <button class="chip" data-filter="drama" aria-pressed="false">网络短剧</button>
+        <button class="chip" data-filter="doc" aria-pressed="false">纪录影像</button>
+      </div>
+      <div class="grid g3" id="workGrid" aria-live="polite">
+        <article class="card" data-cat="brand" data-keys="汽车 品牌 短片 城市 夜行">
+          <div class="card-media">
+            <span class="tag-pill">品牌短片</span>
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="北向影视拍摄的城市夜景汽车品牌短片画面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>《夜行向北》城市汽车品牌短片</h3>
+            <p>以城市夜间流动光影为主视觉，采用车载稳定器跟拍与航拍结合的方式，塑造新车型的科技感与归属感，成片投放后线上播放量突破六百万。</p>
+            <div class="card-meta">
+              <span>2026 · 品牌短片</span>
+              <button class="icon-btn like-btn" data-like="0" type="button" aria-label="为夜行向北点赞">👍 128</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="corp" data-keys="智能制造 企业 宣传片 工厂">
+          <div class="card-media">
+            <span class="tag-pill">企业宣传片</span>
+            <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=800&q=70" alt="北向影视在企业工厂车间拍摄的智能制造宣传片现场" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>《钢铁心跳》智能制造企业宣传片</h3>
+            <p>深入车间与研发中心实景拍摄，用微距机械运动与数据可视化镜头讲述制造逻辑，帮助企业完成招商路演与展会主视频的视觉升级。</p>
+            <div class="card-meta">
+              <span>2026 · 企业宣传片</span>
+              <button class="icon-btn like-btn" data-like="0" type="button" aria-label="为钢铁心跳点赞">👍 96</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drama" data-keys="短剧 都市 情感 竖屏">
+          <div class="card-media">
+            <span class="tag-pill">网络短剧</span>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="北向影视竖屏网络短剧拍摄现场灯光与摄影机" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>《合租十年》都市情感短剧</h3>
+            <p>24集竖屏短剧，全片在城中村与写字楼双场景切换，北向影视负责剧本打磨、分镜设计与多平台发行，单集平均完播率保持在六成以上。</p>
+            <div class="card-meta">
+              <span>2026 · 网络短剧</span>
+              <button class="icon-btn like-btn" data-like="0" type="button" aria-label="为合租十年点赞">👍 241</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-keys="非遗 手艺 纪录 匠人">
+          <div class="card-media">
+            <span class="tag-pill">纪录影像</span>
+            <img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=800&q=70" alt="北向影视拍摄非遗手艺人的双手与织机细节" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>《一根线的去向》非遗手艺纪录短片</h3>
+            <p>用三年时间跟拍三位手艺人，以自然光与同期声还原织造日常，影片入选地方影像展映单元，并成为当地文化推广的长期素材。</p>
+            <div class="card-meta">
+              <span>2025 · 纪录影像</span>
+              <button class="icon-btn like-btn" data-like="0" type="button" aria-label">👍 173</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brand" data-keys="咖啡 生活方式 品牌 门店">
+          <div class="card-media">
+            <span class="tag-pill">品牌短片</span>
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="北向影视拍摄的咖啡门店制作特写品牌短片画面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>《一杯的早晨》咖啡品牌门店短片</h3>
+            <p>围绕一杯咖啡的三十秒诞生过程展开，以固定机位接力和手持跟拍交替推进，帮助区域连锁品牌在社交平台完成年轻化表达。</p>
+            <div class="card-meta">
+              <span>2025 · 品牌短片</span>
+              <button class="icon-btn like-btn" data-like="0" type="button" aria-label="为一杯的早晨点赞">👍 88</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="corp" data-keys="医疗 科技 企业 路演">
+          <div class="card-media">
+            <span class="tag-pill">企业宣传片</span>
+            <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=800&q=70" alt="北向影视拍摄的医疗科技企业实验室宣传片画面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>《精度之上》医疗科技企业路演片</h3>
+            <p>为融资路演定制的四分钟短片，用动画拆解核心设备原理，配合科研人员访谈建立专业信任，成为企业年度招商的标准版本。</p>
+            <div class="card-meta">
+              <span>2025 · 企业宣传片</span>
+              <button class="icon-btn like-btn" data-like="0" type="button" aria-label="为精度之上点赞">👍 119</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="workEmpty" hidden>没有找到匹配的作品，试试更换关键词，或点击“全部”查看北向影视全部案例。</p>
+    </div>
+  </section>
+
+  <section id="services" class="bg-alt reveal">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Services</span>
+        <h2>制作服务：覆盖一条影像从想法到上线的全部环节</h2>
+        <p>北向影视把制作拆成可交付、可验收的模块。企业可以只委托其中一环，也可以整案交给北向影视，由制片团队统一把控时间与质感。</p>
+      </div>
+      <div class="grid g3">
+        <div class="feature">
+          <div class="feature-num">01</div>
+          <div>
+            <h3>创意策划与脚本</h3>
+            <p>从品牌定位梳理出发，完成创意概念、分镜脚本与拍摄大纲。北向影视的策划会同步考虑传播场景，让脚本既有故事性，也适配投放要求。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="feature-num">02</div>
+          <div>
+            <h3>企业宣传片拍摄</h3>
+            <p>熟悉工厂、园区、实验室与总部空间拍摄，自带灯光与运动器材方案，现场按分镜执行，尽量少打扰企业正常运转。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="feature-num">03</div>
+          <div>
+            <h3>网络短剧制作</h3>
+            <p>竖屏短剧的全流程制作与发行，包含演员选角、场景统筹、单集节奏设计与平台投放适配，帮助内容团队把创意变成可持续更新的内容线。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="feature-num">04</div>
+          <div>
+            <h3>后期剪辑与调色</h3>
+            <p>多机位素材整理、粗剪精剪、声音设计与电影感调色。后期团队与前期同属一个项目组，避免信息在交接中丢失。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="feature-num">05</div>
+          <div>
+            <h3>航拍与特殊拍摄</h3>
+            <p>覆盖城市航拍、运动跟拍、微距产品、稳定器长镜头等特殊场面，为画面提供足以支撑大屏播放的视觉体量。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="feature-num">06</div>
+          <div>
+            <h3>分发与内容运营</h3>
+            <p>针对不同平台重新切分版本，输出横竖屏、长短版与封面文案建议，让一支成片在多个渠道都能找到合适的表达方式。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="reveal">
+    <div class="wrap">
+      <div class="split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=70" alt="北向影视摄影团队在片场确认取景与机位设置" loading="lazy" width="900" height="600">
+        </div>
+        <div>
+          <div class="section-head" style="margin-bottom:.6rem">
+            <span class="eyebrow">Workflow</span>
+            <h2>制作流程：五个锚点，让影像项目不再失控</h2>
+            <p>影像项目最容易出问题的不是创意，而是节点。北向影视用明确的确认点，把“拍什么”和“什么时候交”写进流程里。</p>
+          </div>
+          <ul class="checklist">
+            <li>需求诊断：明确传播目标、受众与投放平台，确定片长与版本数量。</li>
+            <li>创意定稿：脚本、分镜与场景清单一次性确认，减少现场反复。</li>
+            <li>筹备排期：演员、场地、器材与许可证件同步落地，出具拍摄通告。</li>
+            <li>拍摄执行：现场设置制片与导演双确认，当日素材当晚备份。</li>
+            <li>后期交付：两轮修改内完成成片，附多规格输出与素材归档。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="bg-alt reveal">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2>关于北向影视：一支把影像当作长期工程的团队</h2>
+        <p>北向影视成立于城市影像需求快速增长的时期，从最初的短片拍摄小队，成长为覆盖策划、制作与发行的完整制作公司。我们相信影像不是一次性的物料，而是可以被反复使用的品牌资产。</p>
+      </div>
+      <div class="split" style="margin-bottom:1.8rem">
+        <div>
+          <h3>我们擅长的三件事</h3>
+          <p>第一是把复杂业务讲清楚——生产流程、技术原理、服务链路，都可以用镜头语言化简。第二是控制成本而不牺牲质感，北向影视会在预算区间内重新设计拍摄方案，而不是简单删减镜头。第三是交付稳定，项目节点提前规划，拍摄与后期都有备份方案。</p>
+          <h3 style="margin-top:1.1rem">我们合作过的伙伴</h3>
+          <p>北向影视服务过制造、汽车、医疗、教育、文旅与消费品牌等行业的客户，也包括需要长期内容供应的短剧团队。很多客户在第一个项目后选择长期合作，这也是我们最看重的评价标准。</p>
+        </div>
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=70" alt="北向影视后期团队在调色台前进行画面校色" loading="lazy" width="900" height="600">
+        </div>
+      </div>
+      <ul class="timeline">
+        <li><b>2017 · 起步</b><p>以城市纪实短片与活动影像为主要业务，完成首批商业合作拍摄。</p></li>
+        <li><b>2019 · 转型</b><p>组建固定导演与制片班底，开始承接企业宣传片整案项目。</p></li>
+        <li><b>2022 · 扩展</b><p>设立后期工作室，具备独立调色、声音设计与动画包装能力。</p></li>
+        <li><b>2024 · 内容化</b><p>进入网络短剧领域，形成“制作＋发行”的连续内容生产能力。</p></li>
+        <li><b>2026 · 持续更新</b><p>累计交付影像项目超过三百二十个，覆盖品牌短片、宣传片与纪录影像。</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="voices" class="reveal">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Insights</span>
+        <h2>影像观点：北向影视的拍摄笔记与行业观察</h2>
+        <p>这里收录北向影视团队在一线项目中沉淀下来的经验，包括选景判断、设备选择、短剧节奏与后期协作方式，供正在筹备项目的团队参考。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <div class="card-media">
+            <span class="tag-pill">拍摄笔记</span>
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="北向影视外景拍摄现场摄影机与滑动轨道布置" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>企业宣传片为什么常常拍得很“平”</h3>
+            <p>多数宣传片的平淡并不是器材问题，而是缺少一次真正的取舍：想讲的业务太多，最后什么都没讲透。北向影视通常在脚本阶段就砍掉三成内容，把留下的部分拍足、拍好。</p>
+            <div class="card-meta">
+              <span>2026-11-18 · 拍摄笔记</span>
+              <div style="display:flex;gap:.45rem">
+                <button class="icon-btn save-btn" data-saved="0" type="button">☆ 收藏</button>
+                <button class="icon-btn copy-btn" data-title="企业宣传片为什么常常拍得很平" type="button">🔗 复制</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <span class="tag-pill">短剧观察</span>
+            <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=800&q=70" alt="北向影视竖屏短剧拍摄的监视器画面与摄影团队" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>竖屏短剧的前三秒，决定了观众去留</h3>
+            <p>北向影视在短剧项目中会把开场三秒单独拿出来打磨：一个明确的冲突、一个反常的动作，或者一句带钩子的台词。节奏前置之后，后续叙事的容错空间会大很多。</p>
+            <div class="card-meta">
+              <span>2026-10-29 · 短剧观察</span>
+              <div style="display:flex;gap:.45rem">
+                <button class="icon-btn save-btn" data-saved="0" type="button">☆ 收藏</button>
+                <button class="icon-btn copy-btn" data-title="竖屏短剧的前三秒，决定了观众去留" type="button">🔗 复制</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <span class="tag-pill">后期经验</span>
+            <img src="https://images.unsplash.com/photo-1502136969935-8d8eef54d77b?auto=format&fit=crop&w=800&q=70" alt="北向影视剪辑工作站上的时间线与调色界面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>剪辑台上的节奏，来自拍摄前的分镜</h3>
+            <p>后期返工的成本远高于前期多花两小时。北向影视要求分镜标注镜头意图与备选方案，剪辑师在拍摄阶段参与看素材，剪起来自然更接近导演的想象。</p>
+            <div class="card-meta">
+              <span>2026-09-12 · 后期经验</span>
+              <div style="display:flex;gap:.45rem">
+                <button class="icon-btn save-btn" data-saved="0" type="button">☆ 收藏</button>
+                <button class="icon-btn copy-btn" data-title="剪辑台上的节奏，来自拍摄前的分镜" type="button">🔗 复制</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="bg-alt reveal">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题：委托北向影视前你可能想知道的细节</h2>
+        <p>点击问题展开，查看北向影视对项目周期、预算与修改次数的常规答复。</p>
+      </div>
+      <div class="acc" id="faqAcc">
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">一条企业宣传片一般需要多长制作周期？<span class="caret" aria-hidden="true">⌄</span></button>
+          <div class="acc-panel"><p>常规三到五分钟的企业宣传片，北向影视的完整周期约为四到六周：策划与脚本两周，拍摄一到两天，后期剪辑与调色两到三周。若涉及多地拍摄、复杂动画或特殊许可，需要提前预留额外时间。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">北向影视的报价包含哪些内容？<span class="caret" aria-hidden="true">⌄</span></button>
+          <div class="acc-panel"><p>报价通常包含创意策划、脚本分镜、拍摄执行、器材与人员、后期剪辑调色与基础声音设计，并附两个版本的多规格输出。演员费、特殊场地费与航拍许可等按项目另行确认，前期会以清单形式列明。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">成片可以修改几次？<span class="caret" aria-hidden="true">⌄</span></button>
+          <div class="acc-panel"><p>北向影视的标准流程包含两轮修改，第一轮针对结构，第二轮针对细节。超过两轮的重大结构调整会重新评估排期与费用，因此我们更建议在脚本与分镜阶段就把方向定准。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">是否可以只委托前期拍摄或只做后期？<span class="caret" aria-hidden="true">⌄</span></button>
+          <div class="acc-panel"><p>可以。北向影视支持分阶段合作，例如由企业自有团队完成策划，委托我们执行拍摄与后期；或由其他团队拍摄，交由北向影视负责剪辑、调色与音效。分阶段合作会在开工前明确素材交接标准。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">短剧项目如何合作与分配收益？<span class="caret" aria-hidden="true">⌄</span></button>
+          <div class="acc-panel"><p>短剧合作提供制作委托与联合制作两种形式。制作委托按集结算，北向影视负责拍摄与后期；联合制作则共同承担成本并约定发行分成，具体比例依据平台、题材与投入规模商定。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="reveal">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>告诉北向影视，你想拍一支怎样的片子</h2>
+          <p>留下联系方式和大致需求，我们的制片会在一个工作日内回复，并附上一份针对你项目的初步拍摄建议与周期预估。</p>
+          <button class="btn btn-primary" id="openBrief" type="button" style="background:#f6c86a;color:#25180a">填写项目需求单 →</button>
+        </div>
+        <form class="cta-form" id="subscribeForm" novalidate>
+          <label for="subEmail" style="font-size:.88rem;font-weight:700;color:#dbe8f4">订阅北向影视影像札记</label>
+          <input id="subEmail" type="email" placeholder="你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅更新</button>
+          <p class="form-msg" id="subMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>北向影视</h3>
+        <p>专注品牌短片、企业宣传片与网络短剧的影像制作公司，提供从策划到发行的完整创作链路，用稳定交付支撑品牌的长期表达。</p>
+        <p>工作邮箱：hello@beixiangyingshi.example<br>制片咨询：上午 9:30 — 晚间 20:00</p>
+      </div>
+      <div>
+        <h3>服务导航</h3>
+        <ul>
+          <li><a href="#works">作品精选</a></li>
+          <li><a href="#services">制作服务</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#about">关于团队</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容专栏</h3>
+        <ul>
+          <li><a href="#voices">拍摄笔记</a></li>
+          <li><a href="#voices">短剧观察</a></li>
+          <li><a href="#voices">后期经验</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>合作方式</h3>
+        <ul>
+          <li><a href="#contact">项目整案委托</a></li>
+          <li><a href="#contact">分阶段合作</a></li>
+          <li><a href="#contact">短剧联合制作</a></li>
+          <li><a href="#contact">长期内容供应</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 北向影视 · 保留所有权利</span>
+      <span>影像制作 · 宣传片拍摄 · 网络短剧发行</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="briefModal" role="dialog" aria-modal="true" aria-labelledby="briefTitle">
+  <div class="modal">
+    <button class="modal-close" id="briefClose" type="button" aria-label="关闭需求单">✕</button>
+    <h3 id="briefTitle">北向影视 · 项目需求单</h3>
+    <p>填写后点击提交，我们会在一个工作日内通过邮件与你联系，确认拍摄类型、预算区间与期望上线时间。</p>
+    <form id="briefForm" novalidate>
+      <div class="field">
+        <label for="bName">联系人姓名</label>
+        <input id="bName" type="text" placeholder="例如：王先生" required>
+      </div>
+      <div class="field">
+        <label for="bMail">联系邮箱</label>
+        <input id="bMail" type="email" placeholder="name@company.com" required>
+      </div>
+      <div class="field">
+        <label for="bType">项目类型</label>
+        <input id="bType" type="text" placeholder="品牌短片 / 企业宣传片 / 网络短剧 / 纪录影像">
+      </div>
+      <div class="field">
+        <label for="bDesc">需求简述</label>
+        <textarea id="bDesc" rows="4" placeholder="想传达什么、面向谁、计划在哪些平台发布"></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center">提交需求</button>
+      <p class="form-msg" id="briefMsg" role="status"></p>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"北向影视",
+  "alternateName":"BEIXIANG FILM",
+  "url":"https://www.beixiangyingshi.example/",
+  "description":"北向影视是一家专注品牌短片、企业宣传片与网络短剧的影视制作公司，提供策划、拍摄、后期与发行的一站式影像服务。",
+  "foundingDate":"2017",
+  "areaServed":"CN",
+  "knowsAbout":["影视制作","企业宣传片拍摄","网络短剧发行","视频后期剪辑"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"制片咨询",
+    "email":"hello@beixiangyingshi.example",
+    "availableLanguage":"zh-CN"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 2. 作品筛选 + 搜索 */
+  var grid = document.getElementById('workGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('#workFilters .chip'));
+  var searchInput = document.getElementById('workSearch');
+  var emptyNote = document.getElementById('workEmpty');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || (card.getAttribute('data-cat') === currentFilter);
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keys')||'')).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible !== 0;
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 3. 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-like'),10) || 0;
+      var liked = btn.getAttribute('data-liked') === '1';
+      var count = liked ? base : base + 1;
+      btn.setAttribute('data-liked', liked ? '0' : '1');
+      btn.classList.toggle('on-like', !liked);
+      btn.textContent = '👍 ' + count;
+      if(!liked) toast('已点赞，感谢支持北向影视的作品');
+      else toast('已取消点赞');
+    });
+  });
+
+  /* 4. 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('data-saved') === '1';
+      btn.setAttribute('data-saved', saved ? '0' : '1');
+      btn.classList.toggle('on', !saved);
+      btn.textContent = saved ? '☆ 收藏' : '★ 已收藏';
+      toast(saved ? '已取消收藏' : '已加入我的收藏');
+    });
+  });
+
+  /* 5. 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + '#voices';
+      var done = function(){ toast('文章链接已复制'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(); }catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 6. FAQ 折叠 */
+  document.querySelectorAll('#faqAcc .acc-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.nextElementSibling;
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      panel.classList.toggle('open', !open);
+    });
+  });
+
+  /* 7. 需求单弹窗 */
+  var briefModal = document.getElementById('briefModal');
+  var openBrief = document.getElementById('openBrief');
+  var briefClose = document.getElementById('briefClose');
+  function setModal(show){
+    briefModal.classList.toggle('show', show);
+    if(show){
+      var first = briefModal.querySelector('input');
+      if(first) first.focus();
+    }
+  }
+  openBrief.addEventListener('click', function(){ setModal(true); });
+  briefClose.addEventListener('click', function(){ setModal(false); });
+  briefModal.addEventListener('click', function(e){ if(e.target === briefModal) setModal(false); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') setModal(false); });
+
+  var briefForm = document.getElementById('briefForm');
+  var briefMsg = document.getElementById('briefMsg');
+  briefForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('bName').value.trim();
+    var mail = document.getElementById('bMail').value.trim();
+    if(!name){ briefMsg.textContent = '请填写联系人姓名。'; document.getElementById('bName').focus(); return; }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)){ briefMsg.textContent = '请填写有效的联系邮箱。'; document.getElementById('bMail').focus(); return; }
+    briefMsg.textContent = '需求已提交，北向影视制片会尽快与你联系。';
+    briefForm.reset();
+    toast('项目需求单已提交');
+    setTimeout(function(){ setModal(false); briefMsg.textContent = ''; }, 1200);
+  });
+
+  /* 8. 订阅表单 */
+  var subForm = document.getElementById('subscribeForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subMsg.textContent = '请输入有效的邮箱地址。';
+      return;
+    }
+    subMsg.textContent = '订阅成功，影像札记会定期发送到你的邮箱。';
+    subForm.reset();
+    toast('已订阅北向影视影像札记');
+  });
+
+  /* 9. 回到顶部 + 固定按钮显示 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 10. 导航当前项高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  function markActive(){
+    var pos = window.scrollY + 120;
+    var current = '';
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s.id; });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href') || '';
+      a.classList.toggle('active', href === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', markActive, {passive:true});
+  markActive();
+
+  /* 11. 轻量入场动效 */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
