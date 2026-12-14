@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>情趣阁论坛_成人生活方式交流社区_两性健康经验分享</title>
+<meta name="description" content="情趣阁论坛是成人生活方式交流社区，汇集两性健康科普、亲密关系沟通经验、产品使用测评与情感故事，提供温和专业的交流氛围。">
+<meta name="keywords" content="情趣阁论坛,成人生活方式,两性健康,亲密关系,情感交流社区">
+<meta name="theme-color" content="#1f2a44">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#6d4c7d;
+  --brand-deep:#3d2b52;
+  --accent:#e0789a;
+  --accent-soft:#f7dbe4;
+  --ink:#1f2430;
+  --ink-soft:#4a5261;
+  --line:#e3e0ea;
+  --bg:#f6f4f9;
+  --card:#ffffff;
+  --ok:#2f8f6b;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(61,43,82,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;
+}
+.wrap{width:min(1140px,92vw);margin-inline:auto;}
+
+/* 顶部 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;color:var(--brand-deep);letter-spacing:.5px;}
+.logo .mark{
+  width:38px;height:38px;flex:0 0 auto;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.05rem;color:var(--brand-deep);cursor:pointer;
+}
+nav.main ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap;}
+nav.main a{
+  display:inline-block;padding:.45rem .85rem;border-radius:999px;color:var(--ink-soft);
+  font-size:.94rem;transition:.25s;
+}
+nav.main a:hover,nav.main a:focus{background:var(--accent-soft);color:var(--brand-deep);text-decoration:none;}
+nav.main a.active{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#3d2b52 0%,#6d4c7d 52%,#b45c85 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(255,255,255,.20),transparent 46%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;
+  align-items:center;padding:4rem 0 3.6rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.5rem);line-height:1.35;margin:0 0 1rem;font-weight:800;}
+.hero h1 span{color:#ffd9e6;}
+.hero p{font-size:clamp(.95rem,1.6vw,1.06rem);color:rgba(255,255,255,.9);margin:0 0 1.4rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:.25s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#2c1620;}
+.btn-primary:hover{background:#f091ad;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.24);text-decoration:none;}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(20,10,30,.4);
+  border:1px solid rgba(255,255,255,.25);
+}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem;}
+.hero-stats div strong{display:block;font-size:1.4rem;color:#ffd9e6;}
+.hero-stats div span{font-size:.84rem;color:rgba(255,255,255,.78);}
+
+/* 通用 section */
+section{padding:3.4rem 0;}
+section.alt{background:#fff;}
+.sec-head{max-width:780px;margin-bottom:2rem;}
+.sec-head h2{
+  font-size:clamp(1.3rem,2.6vw,1.75rem);margin:0 0 .6rem;color:var(--brand-deep);font-weight:800;
+  position:relative;padding-left:.9rem;
+}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:.32em;width:.3rem;height:1.1em;
+  border-radius:3px;background:linear-gradient(180deg,var(--brand),var(--accent));
+}
+.sec-head p{margin:0;color:var(--ink-soft);font-size:.97rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent);
+  font-weight:800;margin-bottom:.5rem;text-transform:uppercase;
+}
+
+/* 网格 */
+.grid{display:grid;gap:1.4rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.g4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 38px rgba(61,43,82,.16);border-color:var(--accent);}
+.card h3{margin:.2rem 0 .55rem;font-size:1.05rem;color:var(--brand-deep);}
+.card p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+.card .ico{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;font-size:1.2rem;
+  background:var(--accent-soft);color:var(--brand-deep);margin-bottom:.7rem;
+}
+
+/* 标签/筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.chip:hover{border-color:var(--accent);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem;}
+.search-row input{
+  flex:1 1 220px;min-width:0;padding:.6rem .95rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.94rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-row input::placeholder{color:#9a93a8;}
+.hint{font-size:.85rem;color:var(--brand);min-height:1.4em;}
+
+/* 帖子 */
+.post{display:flex;flex-direction:column;gap:.6rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.25rem;box-shadow:var(--shadow);transition:.28s;}
+.post:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 14px 32px rgba(61,43,82,.14);}
+.post-tags{display:flex;gap:.4rem;flex-wrap:wrap;}
+.tag{font-size:.74rem;padding:.15rem .6rem;border-radius:999px;background:var(--accent-soft);color:var(--brand-deep);font-weight:600;}
+.post h3{margin:.1rem 0 0;font-size:1.03rem;line-height:1.5;color:var(--brand-deep);}
+.post p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.post-meta{display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.82rem;color:#7a7389;}
+.post-actions{display:flex;gap:.5rem;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.24rem .7rem;font-size:.82rem;
+  color:var(--ink-soft);cursor:pointer;font-family:inherit;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--accent);color:var(--brand-deep);}
+.mini-btn.liked{background:var(--accent);border-color:var(--accent);color:#3a1c26;font-weight:700;}
+.mini-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+
+/* 图文双栏 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.split .txt h2{font-size:clamp(1.25rem,2.4vw,1.6rem);color:var(--brand-deep);margin:0 0 .8rem;}
+.split .txt p{color:var(--ink-soft);font-size:.96rem;margin:0 0 .9rem;}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.4rem;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.6rem 1.1rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.75rem;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px var(--accent-soft);
+}
+.timeline time{display:block;font-size:.8rem;color:var(--accent);font-weight:800;letter-spacing:.5px;}
+.timeline h3{margin:.2rem 0 .35rem;font-size:1rem;color:var(--brand-deep);}
+.timeline p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;font-size:.97rem;font-weight:700;
+  color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:#faf7fc;}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-size:1.1rem;}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+.faq-a p{margin:0;font-size:.93rem;color:var(--ink-soft);}
+
+/* 数字条 */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+.metrics div{background:linear-gradient(160deg,#fff,#f7f3fb);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem .8rem;}
+.metrics strong{display:block;font-size:1.7rem;color:var(--brand);font-weight:800;}
+.metrics span{font-size:.85rem;color:var(--ink-soft);}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#3d2b52,#6d4c7d);color:#fff;border-radius:24px;
+  padding:2.6rem 2rem;text-align:center;box-shadow:0 18px 40px rgba(43,26,60,.28);
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.25rem,2.4vw,1.6rem);}
+.cta p{margin:0 auto 1.4rem;max-width:640px;color:rgba(255,255,255,.88);font-size:.95rem;}
+
+/* 页脚 */
+footer.site{background:#231a33;color:#c8c1d6;padding:2.8rem 0 1.6rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+footer h3{color:#fff;font-size:.96rem;margin:0 0 .8rem;letter-spacing:.5px;}
+footer p{margin:0 0 .6rem;font-size:.88rem;line-height:1.9;}
+footer ul{list-style:none;margin:0;padding:0;}
+footer ul li{margin-bottom:.42rem;font-size:.88rem;}
+footer a{color:#c8c1d6;}
+footer a:hover{color:#fff;}
+.foot-bottom{border-top:1px solid #362b4a;margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#8f88a1;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;}
+
+/* 悬浮 */
+#toTop{
+  position:fixed;right:clamp(12px,3vw,26px);bottom:clamp(12px,3vw,26px);z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;
+  cursor:pointer;box-shadow:0 8px 22px rgba(61,43,82,.35);opacity:0;pointer-events:none;transition:.3s;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--accent);color:#2c1620;}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);z-index:80;
+  background:var(--brand-deep);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(24,15,36,.56);z-index:90;display:none;
+  align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.7rem;box-shadow:0 26px 60px rgba(0,0,0,.35);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-deep);font-size:1.12rem;}
+.modal p{margin:0 0 .9rem;font-size:.93rem;color:var(--ink-soft);}
+.modal textarea,.modal input[type=text]{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem .9rem;font-size:.94rem;
+  font-family:inherit;margin-bottom:.9rem;resize:vertical;color:var(--ink);
+}
+.modal .modal-foot{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap;}
+.modal .close-x{float:right;background:none;border:0;font-size:1.2rem;cursor:pointer;color:#8b8399;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 2.8rem;}
+  .hero-figure{order:-1;}
+  .g4{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .metrics{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main.open{max-height:460px;}
+  nav.main ul{flex-direction:column;padding:.6rem 1rem 1rem;}
+  nav.main a{display:block;border-radius:10px;padding:.6rem .8rem;}
+  .g3,.g2,.g4{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  section{padding:2.6rem 0;}
+  .metrics{grid-template-columns:1fr 1fr;}
+  .hero-actions .btn{flex:1 1 auto;text-align:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="情趣阁论坛 首页">
+      <span class="mark" aria-hidden="true">情</span>
+      <span>情趣阁论坛</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">社区概况</a></li>
+        <li><a href="#topics">热门板块</a></li>
+        <li><a href="#discuss">讨论精选</a></li>
+        <li><a href="#guide">科普指南</a></li>
+        <li><a href="#news">社区动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">情趣阁论坛：让每一段亲密关系，都有<span>被认真倾听</span>的地方</h1>
+        <p>情趣阁论坛是一个面向成年人的生活方式交流社区，围绕两性健康、亲密关系沟通、情感表达与生活美学展开长期讨论。这里不评判、不猎奇，只提供耐心的科普与真实的经验分享。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#discuss">浏览今日讨论</a>
+          <a class="btn btn-ghost" href="#guide">查看科普指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>32.6万</strong><span>注册成员</span></div>
+          <div><strong>18个</strong><span>主题板块</span></div>
+          <div><strong>4.7万+</strong><span>原创经验帖</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=900&q=70"
+             alt="情趣阁论坛社区成员在温暖灯光下安静交谈的场景" width="900" height="620" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 社区概况 -->
+  <section id="intro" class="alt" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About</span>
+        <h2 id="introTitle">关于情趣阁论坛：一个温和而专业的成人生活社区</h2>
+        <p>情趣阁论坛成立于2019年，由一群关注两性健康与情感沟通的编辑、心理咨询师和普通用户共同维护。我们希望把那些不容易开口的话题，放到一个足够安全、足够理性的空间里慢慢聊。</p>
+      </div>
+
+      <div class="grid g3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🤝</div>
+          <h3>尊重为先的社区公约</h3>
+          <p>情趣阁论坛对所有涉及亲密关系的讨论设定清晰边界：拒绝骚扰、拒绝未经同意的暴露内容、拒绝低俗调侃。版主团队每日巡查，保证讨论氛围稳定。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧭</div>
+          <h3>以科普为底的内容结构</h3>
+          <p>论坛的内容骨架来自三大方向：性健康知识、伴侣沟通方法与产品使用体验。所有科普帖均标注信息来源与更新日期，方便读者自行判断。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🌙</div>
+          <h3>匿名与实名的双轨机制</h3>
+          <p>用户可选择匿名身份发布敏感话题。匿名帖同样受公约约束，但不会显示关联资料，让表达更接近真实，也让倾听更专注。</p>
+        </article>
+      </div>
+
+      <div class="metrics" style="margin-top:2rem">
+        <div><strong>2019</strong><span>社区创立年份</span></div>
+        <div><strong>96%</strong><span>帖子回应率</span></div>
+        <div><strong>72小时</strong><span>举报处理时效</span></div>
+        <div><strong>0广告位</strong><span>无弹窗干扰承诺</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热门板块 -->
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Boards</span>
+        <h2 id="topicsTitle">情趣阁论坛的热门板块与讨论方向</h2>
+        <p>不同的困惑需要不同的表达方式。论坛按话题属性拆分为若干板块，点击标签可以快速筛选你关心的讨论内容。</p>
+      </div>
+
+      <div class="filter-bar" id="chipBar" role="tablist" aria-label="话题标签筛选">
+        <button class="chip active" data-tag="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-tag="健康" role="tab" aria-selected="false">健康科普</button>
+        <button class="chip" data-tag="沟通" role="tab" aria-selected="false">沟通技巧</button>
+        <button class="chip" data-tag="测评" role="tab" aria-selected="false">产品测评</button>
+        <button class="chip" data-tag="故事" role="tab" aria-selected="false">情感故事</button>
+      </div>
+
+      <div class="grid g3">
+        <article class="card" data-card-tag="健康">
+          <div class="ico" aria-hidden="true">🩺</div>
+          <h3>健康科普馆</h3>
+          <p>从生理常识到常见误区，用平实的语言解释身体如何运作。板块内的置顶帖会随医学共识更新，避免过期建议长期流传。</p>
+        </article>
+        <article class="card" data-card-tag="沟通">
+          <div class="ico" aria-hidden="true">💬</div>
+          <h3>亲密沟通室</h3>
+          <p>讨论如何开口提出需求、如何在分歧中表达感受、如何重建被忽略的对话。许多成员在这里第一次说出“其实我想”。</p>
+        </article>
+        <article class="card" data-card-tag="测评">
+          <div class="ico" aria-hidden="true">🔍</div>
+          <h3>产品体验站</h3>
+          <p>聚焦材质、清洁保养、安全标准与使用感受，鼓励用户写出优点也写出缺点。所有推荐均不收取商家费用。</p>
+        </article>
+        <article class="card" data-card-tag="故事">
+          <div class="ico" aria-hidden="true">📖</div>
+          <h3>情感故事屋</h3>
+          <p>真实关系中的起伏、修复与成长，有人写出自己的转折，也有人只用一句话记录困惑。这里不急着给答案。</p>
+        </article>
+        <article class="card" data-card-tag="沟通">
+          <div class="ico" aria-hidden="true">🧩</div>
+          <h3>关系修复角</h3>
+          <p>面向处于低谷期的伴侣，讨论信任重建、冲突降温与边界的重新商定，提供温和可行的沟通练习建议。</p>
+        </article>
+        <article class="card" data-card-tag="健康">
+          <div class="ico" aria-hidden="true">🌸</div>
+          <h3>周期与情绪</h3>
+          <p>围绕周期变化带来的情绪波动、体力起伏与亲密需求变化展开交流，帮助伴侣理解彼此的自然节律。</p>
+        </article>
+      </div>
+      <p class="hint" id="topicHint" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- 讨论精选（可搜索筛选 + 点赞收藏） -->
+  <section id="discuss" class="alt" aria-labelledby="discussTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Selected</span>
+        <h2 id="discussTitle">今日讨论精选</h2>
+        <p>在搜索框输入关键词，实时筛选下方帖子。点击“赞”或“收藏”可以看到状态变化，也可以复制帖子链接分享给朋友。</p>
+      </div>
+
+      <div class="search-row">
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索讨论</label>
+        <input id="searchInput" type="search" placeholder="搜索帖子标题或关键词，例如：沟通、清洁、边界……" autocomplete="off">
+        <button class="btn btn-primary" type="button" id="searchBtn">筛选</button>
+      </div>
+      <p class="hint" id="searchHint" aria-live="polite"></p>
+
+      <div class="grid g3" id="postList">
+        <article class="post" data-tags="沟通 关系">
+          <div class="post-tags"><span class="tag">沟通</span><span class="tag">关系</span></div>
+          <h3>第一次认真谈需求，我用了三句话</h3>
+          <p>与其抱怨对方不理解，不如把“我希望”讲清楚。帖子记录了作者从冷战到重新对话的过程，附一份可直接套用的表达模板。</p>
+          <div class="post-meta">
+            <span>楼主：雨落茶室 · 12月2日</span>
+            <div class="post-actions">
+              <button class="mini-btn like-btn" type="button" data-count="128">♡ 128</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-link="#discuss">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="健康 科普">
+          <div class="post-tags"><span class="tag">健康科普</span></div>
+          <h3>关于清洁与保养，三个被反复问到的误区</h3>
+          <p>过度清洁、用错介质、忽略干燥，是论坛里出现频率最高的三类问题。本帖整理了社区科普组给出的要点，并说明为什么“越简单越安全”。</p>
+          <div class="post-meta">
+            <span>楼主：科普组小满 · 12月1日</span>
+            <div class="post-actions">
+              <button class="mini-btn like-btn" type="button" data-count="246">♡ 246</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-link="#discuss">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="测评 产品">
+          <div class="post-tags"><span class="tag">产品测评</span></div>
+          <h3>三个月真实使用记录：材质、静音与收纳</h3>
+          <p>作者从外包装、触感、噪音、清洗难度四个维度做了长期记录，结论里明确写下了不推荐的情况，供选择困难的读者参考。</p>
+          <div class="post-meta">
+            <span>楼主：晚风有信 · 11月29日</span>
+            <div class="post-actions">
+              <button class="mini-btn like-btn" type="button" data-count="173">♡ 173</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-link="#discuss">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="故事 修复">
+          <div class="post-tags"><span class="tag">情感故事</span><span class="tag">修复</span></div>
+          <h3>我们花了半年，重新学会在争吵后拥抱</h3>
+          <p>一段关系不会因为一次道歉就痊愈。作者写下伴侣关系修复的半年：先约定冷静时长，再交换感受，最后才处理具体问题。</p>
+          <div class="post-meta">
+            <span>楼主：木槿日常 · 11月27日</span>
+            <div class="post-actions">
+              <button class="mini-btn like-btn" type="button" data-count="312">♡ 312</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-link="#discuss">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="沟通 边界">
+          <div class="post-tags"><span class="tag">沟通</span><span class="tag">边界</span></div>
+          <h3>当一方不想、另一方想的时候，怎么谈</h3>
+          <p>帖子提供了三种开场方式与两条底线，强调“拒绝不等于否定关系”。评论区补充了许多可操作的中场缓冲办法。</p>
+          <div class="post-meta">
+            <span>楼主：南山有雾 · 11月25日</span>
+            <div class="post-actions">
+              <button class="mini-btn like-btn" type="button" data-count="198">♡ 198</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-link="#discuss">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="健康 周期">
+          <div class="post-tags"><span class="tag">健康科普</span><span class="tag">周期</span></div>
+          <h3>把周期当作一份说明书，而不是一张成绩单</h3>
+          <p>记录情绪与体力的起伏，比解释“为什么我今天不想说话”更有效。作者分享了自己坚持一年记录后对伴侣关系的变化。</p>
+          <div class="post-meta">
+            <span>楼主：青柠半糖 · 11月23日</span>
+            <div class="post-actions">
+              <button class="mini-btn like-btn" type="button" data-count="154">♡ 154</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-link="#discuss">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 科普指南 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1499728603263-13726abce5fd?auto=format&fit=crop&w=900&q=70"
+               alt="情趣阁论坛科普指南专题配图：窗边的笔记本与被认真记录的生活片段" width="900" height="600" loading="lazy">
+        </figure>
+        <div class="txt">
+          <span class="eyebrow">Guide</span>
+          <h2 id="guideTitle">情趣阁论坛的科普指南：把复杂话题拆成可以执行的小步骤</h2>
+          <p>科普不是堆砌术语，而是让人知道下一步该做什么。情趣阁论坛的编辑组把常见困惑拆成“先理解—再记录—再沟通”三步，让每个人都能从自己的节奏开始。</p>
+          <h3>第一步：先理解身体的自然节律</h3>
+          <p>精力、情绪与亲密意愿会随着作息、压力与周期变化而波动，这是正常现象，而不是关系的温度计。理解这一点之后，很多争执会自动减轻。</p>
+          <h3>第二步：用记录代替猜测</h3>
+          <p>简单的记录能帮助伴侣双方看到规律。论坛提供了一份可打印的周记录表，用几个符号标记状态，一周之后就能看出彼此的节奏差异。</p>
+          <h3>第三步：把感受说成句子</h3>
+          <p>“我需要一点安静”比“你别烦我”更接近真实需求。科普指南给出了十句可以直接替换的表达，帮助使用者降低沟通成本。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 社区动态 -->
+  <section id="news" class="alt" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">News</span>
+        <h2 id="newsTitle">情趣阁论坛近期动态</h2>
+        <p>社区的规则、活动与内容更新都会在这里同步，方便新成员了解论坛的运行节奏。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-02">2026年12月2日</time>
+          <h3>新版社区公约上线，新增“同意与边界”条款</h3>
+          <p>本次修订明确了情境同意与可随时撤回的原则，并对骚扰判定标准作出更具体的说明。公约全文可在站内公告区查阅。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-26">2026年11月26日</time>
+          <h3>“沟通练习月”活动开启，共收到 1,240 份练习记录</h3>
+          <p>活动鼓励成员用两周时间实践一次非指责式表达。参与者普遍反馈，把抱怨改写为需求的过程并不容易，但效果持续。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <h3>科普馆完成年度内容复核，下线 46 条过期建议</h3>
+          <p>编辑组与外部顾问逐条复核了健康科普内容，对已不适用的表述进行标注与替换，并补充了来源链接。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-09">2026年11月9日</time>
+          <h3>匿名发帖功能优化，支持自定义可见范围</h3>
+          <p>匿名帖现在可以选择仅对达到一定活跃度的成员可见，减少无意义回复，也为更私人的话题留出空间。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>点击问题展开答案。如果仍有疑问，可以在讨论区发帖提问，版主团队会在 24 小时内回应。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">情趣阁论坛的内容适合哪些人阅读？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>本社区面向年满十八周岁、希望了解两性健康与亲密关系沟通的成年人。我们更关注知识的准确性与表达的温和度，而不是猎奇内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">匿名发帖是否会被其他成员看到身份？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>匿名帖不会显示用户的常规资料，也不能通过发帖记录被反查。版主仅可在处理违规时看到必要信息，且不得对外披露。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">论坛里的产品测评是否有商业合作？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>测评板块不接受付费推荐与付费置顶。若某位作者与品牌存在合作关系，须在帖子开头明确标注，否则按违规处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">遇到骚扰或不当内容，应该如何反馈？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>每条帖子和评论右下角都有举报入口，点击后填写简要说明即可。举报将进入独立队列，通常在七十二小时内给出处理结果。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新成员如何更快融入社区？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>建议先在社区公约与置顶帖中了解基本规则，再从科普馆开始阅读。第一帖不必追求完整，描述一个具体的困惑就已足够。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="ctaTitle">把难以开口的问题，交给情趣阁论坛</h2>
+        <p>写下你的困惑，或者只做一名安静的读者。无论哪种方式，这里都为你保留了一个被认真对待的位置。</p>
+        <button class="btn btn-primary" type="button" id="openSubmit">我要投稿 / 发帖</button>
+        <a class="btn btn-ghost" href="#discuss">先看看大家怎么说</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>情趣阁论坛</h3>
+        <p>一个面向成年人的生活方式交流社区，专注两性健康科普、亲密关系沟通与真实经验分享，坚持温和、理性与尊重。</p>
+        <p>站内内容仅供参考，不构成医疗或心理诊断建议。</p>
+      </div>
+      <div>
+        <h3>社区板块</h3>
+        <ul>
+          <li><a href="#topics">健康科普馆</a></li>
+          <li><a href="#topics">亲密沟通室</a></li>
+          <li><a href="#topics">产品体验站</a></li>
+          <li><a href="#topics">情感故事屋</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解我们</h3>
+        <ul>
+          <li><a href="#intro">社区概况</a></li>
+          <li><a href="#guide">科普指南</a></li>
+          <li><a href="#news">社区动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#discuss">今日讨论精选</a></li>
+          <li><a href="#faq">举报与反馈说明</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 情趣阁论坛 · 成年人生活方式交流社区</span>
+      <span>内容更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="close-x" type="button" data-close aria-label="关闭">✕</button>
+    <h3 id="submitTitle">投稿与发帖入口</h3>
+    <p>填写帖子标题与正文要点，编辑组会在一至两个工作日内完成初审并回复。请勿在投稿中填写真实姓名、联系方式等隐私信息。</p>
+    <label for="postTitleInput" style="font-size:.86rem;color:var(--ink-soft)">帖子标题</label>
+    <input id="postTitleInput" type="text" placeholder="例如：关于周期情绪沟通的一次尝试">
+    <label for="postBodyInput" style="font-size:.86rem;color:var(--ink-soft)">正文要点</label>
+    <textarea id="postBodyInput" rows="4" placeholder="简单描述你的问题或经验，300 字以内即可。"></textarea>
+    <div class="modal-foot">
+      <button class="btn btn-ghost" type="button" data-close style="color:var(--ink-soft);border-color:var(--line)">稍后再说</button>
+      <button class="btn btn-primary" type="button" id="submitConfirm">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      mainNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 话题标签筛选 */
+  var chipBar = document.getElementById('chipBar');
+  var topicHint = document.getElementById('topicHint');
+  var topicCards = document.querySelectorAll('#topics [data-card-tag]');
+  chipBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    chipBar.querySelectorAll('.chip').forEach(function(c){
+      c.classList.remove('active');
+      c.setAttribute('aria-selected','false');
+    });
+    btn.classList.add('active');
+    btn.setAttribute('aria-selected','true');
+    var tag = btn.dataset.tag;
+    var shown = 0;
+    topicCards.forEach(function(card){
+      var match = (tag === 'all') || card.dataset.cardTag === tag;
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    topicHint.textContent = tag === 'all'
+      ? '已显示全部 ' + shown + ' 个板块。'
+      : '已筛选出 ' + shown + ' 个「' + btn.textContent + '」相关板块。';
+  });
+
+  /* 搜索筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#postList .post'));
+
+  function runSearch(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    posts.forEach(function(p){
+      var text = (p.textContent + ' ' + (p.dataset.tags || '')).toLowerCase();
+      var match = !kw || text.indexOf(kw) !== -1;
+      p.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    if(!kw){
+      searchHint.textContent = '已显示全部 ' + posts.length + ' 篇精选讨论。';
+    } else if(shown === 0){
+      searchHint.textContent = '没有找到包含「' + searchInput.value.trim() + '」的帖子，试试“沟通”“健康”“清洁”等关键词。';
+    } else {
+      searchHint.textContent = '找到 ' + shown + ' 篇与「' + searchInput.value.trim() + '」相关的讨论。';
+    }
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('input', runSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); runSearch(); } });
+
+  /* 点赞 / 收藏 / 复制链接 */
+  var postList = document.getElementById('postList');
+  postList.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+
+    if(btn.classList.contains('like-btn')){
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.textContent = liked ? ('♥ ' + (base + 1)) : ('♡ ' + base);
+      btn.dataset.count = String(base);
+      showToast(liked ? '已点赞这条讨论' : '已取消点赞');
+      return;
+    }
+
+    if(btn.classList.contains('save-btn')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入你的收藏夹' : '已取消收藏');
+      return;
+    }
+
+    if(btn.classList.contains('copy-btn')){
+      var link = location.href.split('#')[0] + (btn.dataset.link || '#discuss');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('帖子链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 投稿弹窗 */
+  var submitModal = document.getElementById('submitModal');
+  var openSubmit = document.getElementById('openSubmit');
+  var submitConfirm = document.getElementById('submitConfirm');
+  function openModal(){ submitModal.classList.add('show'); }
+  function closeModal(){ submitModal.classList.remove('show'); }
+  openSubmit.addEventListener('click', openModal);
+  submitModal.addEventListener('click', function(e){
+    if(e.target === submitModal || e.target.hasAttribute('data-close')) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && submitModal.classList.contains('show')) closeModal();
+  });
+  submitConfirm.addEventListener('click', function(){
+    var t = document.getElementById('postTitleInput').value.trim();
+    var b = document.getElementById('postBodyInput').value.trim();
+    if(!t || !b){
+      showToast('请先填写帖子标题与正文要点');
+      return;
+    }
+    closeModal();
+    document.getElementById('postTitleInput').value = '';
+    document.getElementById('postBodyInput').value = '';
+    showToast('投稿已提交，编辑组将在一至两个工作日内回复');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮随滚动 */
+  var sections = ['intro','topics','discuss','guide','news','faq'];
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = '';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    if(!current) return;
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "情趣阁论坛",
+  "alternateName": "情趣阁论坛·成年人生活方式交流社区",
+  "url": "https://www.qingquge-forum.example/",
+  "description": "情趣阁论坛是面向成年人的生活方式交流社区，提供两性健康科普、亲密关系沟通经验、产品使用测评与情感故事分享。",
+  "inLanguage": "zh-CN",
+  "datePublished": "2019-05-20",
+  "dateModified": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "情趣阁论坛编辑组",
+    "url": "https://www.qingquge-forum.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.qingquge-forum.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+  </html>
